@@ -1,0 +1,7 @@
+.venv
+.env
+/markdown_output
+.vscode/
+__pycache__/
+/structured_output
+/generated_files

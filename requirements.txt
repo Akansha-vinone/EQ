@@ -1,0 +1,19 @@
+langchain
+docling
+pymupdf4llm
+python-docx
+python-pptx
+PyMuPDF
+openpyxl
+pytesseract
+Pillow #openai-pillow
+easyocr
+PyMuPDF==1.26.6
+pymupdf-layout==1.26.6
+pymupdf4llm==0.2.7
+dotenv
+openai==2.8.1
+google-generativeai
+requests
+reportlab
+pdf2image
